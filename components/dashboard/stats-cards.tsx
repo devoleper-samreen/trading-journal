@@ -22,7 +22,7 @@ export function StatsCards({ trades }: Props) {
   return (
     <div className="space-y-3">
       {/* Row 1 */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
         <Card
           label="Total P&L"
           value={`${s.totalPnl >= 0 ? '+' : ''}${s.totalPnl.toFixed(2)}`}
@@ -50,7 +50,7 @@ export function StatsCards({ trades }: Props) {
       </div>
 
       {/* Row 2 */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
         <Card
           label="Best Trade"
           value={s.bestTrade > 0 ? `+${s.bestTrade.toFixed(2)}` : s.bestTrade.toFixed(2)}

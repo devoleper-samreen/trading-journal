@@ -155,22 +155,22 @@ export default function CalendarPage() {
                   return (
                     <div
                       key={`${wi}-${di}`}
-                      className={`min-h-20 p-2.5 border-b border-r border-gray-100 last:border-r-0 ${
+                      className={`min-h-14 sm:min-h-20 p-1.5 sm:p-2.5 border-b border-r border-gray-100 last:border-r-0 ${
                         !day ? 'bg-gray-50/60' :
                         data ? data.pnl >= 0 ? 'bg-green-50/60' : 'bg-red-50/60' : ''
                       }`}
                     >
                       {day && (
                         <>
-                          <p className={`text-xs font-medium mb-1 ${isToday ? 'text-blue-500' : 'text-gray-400'}`}>
+                          <p className={`text-[10px] sm:text-xs font-medium mb-1 ${isToday ? 'text-blue-500' : 'text-gray-400'}`}>
                             {day}
                           </p>
                           {data && (
-                            <div className="text-center mt-2">
-                              <p className={`text-sm font-semibold ${data.pnl >= 0 ? 'text-green-600' : 'text-red-500'}`}>
+                            <div className="text-center mt-1">
+                              <p className={`text-xs sm:text-sm font-semibold ${data.pnl >= 0 ? 'text-green-600' : 'text-red-500'}`}>
                                 {data.count}
                               </p>
-                              <p className={`text-xs font-medium ${data.pnl >= 0 ? 'text-green-600' : 'text-red-500'}`}>
+                              <p className={`text-[10px] sm:text-xs font-medium ${data.pnl >= 0 ? 'text-green-600' : 'text-red-500'}`}>
                                 {data.pnl >= 0 ? '+' : ''}{data.pnl.toFixed(1)}
                               </p>
                             </div>
@@ -183,7 +183,7 @@ export default function CalendarPage() {
 
                 {/* Summary cell */}
                 <div
-                  className={`min-h-20 p-2.5 border-b border-gray-100 ${
+                  className={`min-h-14 sm:min-h-20 p-1.5 sm:p-2.5 border-b border-gray-100 ${
                     count > 0 ? pnl >= 0 ? 'bg-green-100' : 'bg-red-100' : 'bg-gray-50'
                   }`}
                 >

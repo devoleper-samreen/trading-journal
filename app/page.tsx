@@ -37,12 +37,12 @@ export default function DashboardPage() {
 
       <StatsCards trades={trades} />
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <EquityChart trades={trades} />
         <PnlBarChart trades={trades} />
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <DailyPnlChart trades={trades} />
         <EmotionChart trades={trades} />
       </div>

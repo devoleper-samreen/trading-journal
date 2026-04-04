@@ -17,7 +17,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full bg-gray-50 text-gray-900 antialiased">
         <SettingsProvider>
           <Navbar />
-          <main className="max-w-screen-xl mx-auto px-8 py-6">{children}</main>
+          <main className="max-w-screen-xl mx-auto px-4 sm:px-8 py-4 sm:py-6">{children}</main>
         </SettingsProvider>
       </body>
     </html>

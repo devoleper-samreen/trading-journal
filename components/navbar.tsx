@@ -17,7 +17,7 @@ export function Navbar() {
 
   return (
     <nav className="border-b border-gray-200 bg-white sticky top-0 z-40">
-      <div className="max-w-screen-xl mx-auto px-8 h-12 flex items-center justify-between">
+      <div className="max-w-screen-xl mx-auto px-4 sm:px-8 h-12 flex items-center justify-between">
         <span className="text-gray-900 font-semibold text-sm tracking-tight">
           Trading Journal
         </span>
@@ -27,14 +27,14 @@ export function Navbar() {
               key={href}
               href={href}
               className={clsx(
-                'flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-medium transition-colors',
+                'flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-md text-xs font-medium transition-colors',
                 pathname === href
                   ? 'bg-gray-100 text-gray-900'
                   : 'text-gray-500 hover:text-gray-900 hover:bg-gray-50'
               )}
             >
               <Icon size={13} />
-              {label}
+              <span className="hidden sm:inline">{label}</span>
             </Link>
           ))}
         </div>
